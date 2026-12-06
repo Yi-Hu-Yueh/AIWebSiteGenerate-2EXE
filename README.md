@@ -17,3 +17,27 @@
 © 2026 Yi-Hu-Yueh. All rights reserved. 版權所有，保留一切權利。
 
 本專案之原創程式、文件及相關素材受著作權保護。除法律另有規定或另有明確授權外，未經權利人事先書面同意，不得重製、修改、散布、再授權或作商業利用。第三方元件仍依其各自授權條款辦理。
+
+---
+
+## 實際網站操作畫面
+
+以下為本平台生成的「山海慢旅」網站之實際執行畫面，內容為示範資料。點選圖片可查看原尺寸。
+
+### 1. 網站首頁與品牌展示
+
+呈現網站名稱、導覽選單、旅遊主視覺與行程探索入口。
+
+[![網站首頁：山海慢旅的品牌與旅遊主視覺](assets/screenshots/01-website-home.jpg)](assets/screenshots/01-website-home.jpg)
+
+### 2. 關鍵字查詢與行程列表
+
+輸入「海岸」後，顯示符合條件的兩筆行程，包含圖片、分類、天數與詳細介紹入口。
+
+[![行程查詢：海岸關鍵字與兩筆實際查詢結果](assets/screenshots/02-trip-search.jpg)](assets/screenshots/02-trip-search.jpg)
+
+### 3. 行程詳細介紹
+
+查看行程圖片、名稱、分類、天數、集合地點、特色、詳細介紹與注意事項。
+
+[![行程詳細介紹：北海岸示範行程的圖片與完整內容](assets/screenshots/03-trip-detail.jpg)](assets/screenshots/03-trip-detail.jpg)
